@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #faf8ff;
+    color: #131b2e;
+  }
+  
+  h1, h2, h3, h4, .font-headline {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .font-mono-data {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom minimal scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(109, 122, 114, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(109, 122, 114, 0.45);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Material symbol styling helper */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+.material-symbols-outlined.fill-current {
+  font-variation-settings: 'FILL' 1;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(0, 105, 72, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(0, 105, 72, 0.7);
+  }
+}
+
+.pulse-glow {
+  animation: pulseGlow 2.5s infinite;
+}
+
+/* Mapbox GL JS popup & control styling */
+.mapboxgl-popup-content {
+  border-radius: 12px;
+  padding: 10px 12px;
+  box-shadow: 0 10px 25px rgba(19, 27, 46, 0.18);
+}
+
+.mapboxgl-ctrl-group {
+  border-radius: 12px !important;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(19, 27, 46, 0.12) !important;
+}
+
+/* Centered toast animations & reduced-motion support */
+@keyframes wayfarerToastEnter {
+  0% {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes wayfarerToastExit {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+
+@keyframes wayfarerToastProgress {
+  0% {
+    transform: scaleX(1);
+  }
+  100% {
+    transform: scaleX(0);
+  }
+}
+
+.wayfarer-toast-enter {
+  animation: wayfarerToastEnter 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.wayfarer-toast-exit {
+  animation: wayfarerToastExit 180ms ease-in forwards;
+}
+
+.wayfarer-toast-progress {
+  animation: wayfarerToastProgress linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wayfarer-toast-enter,
+  .wayfarer-toast-exit,
+  .wayfarer-toast-progress {
+    animation: none !important;
+  }
+}

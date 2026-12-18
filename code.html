@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "inverse-primary": "#68dba9", "surface-container-high": "#e2e7ff", "secondary": "#855300", "on-tertiary-fixed": "#00201d", "surface-container-lowest": "#ffffff", "inverse-surface": "#283044", "on-secondary-fixed-variant": "#653e00", "tertiary-fixed": "#9cf2e8", "on-tertiary": "#ffffff", "on-secondary": "#ffffff", "on-surface": "#131b2e", "primary": "#006948", "on-background": "#131b2e", "on-error-container": "#93000a", "inverse-on-surface": "#eef0ff", "tertiary-fixed-dim": "#80d5cb", "on-secondary-fixed": "#2a1700", "primary-fixed": "#85f8c4", "on-tertiary-fixed-variant": "#00504a", "on-error": "#ffffff", "secondary-fixed-dim": "#ffb95f", "surface-dim": "#d2d9f4", "secondary-fixed": "#ffddb8", "surface-bright": "#faf8ff", "outline": "#6d7a72", "on-primary-fixed-variant": "#005137", "background": "#faf8ff", "surface-container": "#eaedff", "error": "#ba1a1a", "outline-variant": "#bccac0", "tertiary-container": "#248279", "error-container": "#ffdad6", "on-surface-variant": "#3d4a42", "on-primary": "#ffffff", "surface-container-highest": "#dae2fd", "surface-tint": "#006c4a", "secondary-container": "#fea619", "primary-container": "#00855d", "on-secondary-container": "#684000", "surface-variant": "#dae2fd", "on-primary-fixed": "#002114", "surface": "#faf8ff", "tertiary": "#006860", "on-tertiary-container": "#f3fffc", "on-primary-container": "#f5fff7", "surface-container-low": "#f2f3ff", "primary-fixed-dim": "#68dba9" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "space-xs": "0.25rem", "space-md": "1rem", "space-xl": "2.5rem", "gutter": "1.5rem", "gutter-sm": "1rem", "margin-mobile": "1rem", "space-lg": "1.5rem", "gutter-lg": "2rem", "margin-desktop": "3rem", "margin": "2rem" }, "fontFamily": { "body-lg": ["Inter"], "body-md": ["Inter"], "headline-sm": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "display-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "mono-data": ["JetBrains Mono"], "headline-xl": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "label-md": ["Inter"], "headline-xl-mobile": ["Plus Jakarta Sans"], "label-sm": ["Inter"] }, "fontSize": { "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-sm": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "display-lg": ["44px", { "lineHeight": "52px", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "mono-data": ["13px", { "lineHeight": "18px", "fontWeight": "500" }], "headline-xl": ["32px", { "lineHeight": "40px", "fontWeight": "700" }], "headline-lg": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "600" }], "headline-xl-mobile": ["26px", { "lineHeight": "34px", "fontWeight": "700" }], "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "600" }] } } } };</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased min-h-screen"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface/90 backdrop-blur-xl border-b border-outline-variant/30 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 w-full px-gutter-lg flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center text-on-primary-container"><span class="material-symbols-outlined text-[20px]">explore</span></div><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold">Wayfarer</span></div><div class="h-5 w-px bg-outline-variant/40 hidden md:block"></div><button class="hidden md:flex items-center gap-space-xs px-space-sm py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors text-left group"><div class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></div><div class="flex flex-col"><span class="font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors">Pacific Crest Ridge Ride</span><span class="font-label-sm text-label-sm text-on-surface-variant font-mono-data text-mono-data">8 Riders Live</span></div><span class="material-symbols-outlined text-[16px] text-on-surface-variant ml-space-xs">unfold_more</span></button></div><nav class="hidden xl:flex items-center gap-1 p-1 bg-surface-container-low rounded-lg" data-active-classes="bg-surface-container text-on-surface font-semibold shadow-xs"><a aria-current="page" class="px-space-md py-1.5 rounded transition-colors bg-surface-container text-on-surface font-semibold shadow-xs" data-path="live-map-and-convoy" href="#">Live Map &amp; Convoy</a><a class="px-space-md py-1.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md" data-path="waypoints" href="#">Waypoints</a><a class="px-space-md py-1.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md" data-path="split-ledger" href="#">Split Ledger</a><a class="px-space-md py-1.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md" data-path="shared-gallery" href="#">Shared Gallery</a></nav><div class="flex items-center gap-space-md"><button class="hidden sm:flex items-center gap-space-xs h-9 px-space-md rounded-lg bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md transition-all shadow-[0_1px_3px_0_rgba(15,23,42,0.08)] active:scale-95"><span class="material-symbols-outlined text-[18px]">link</span><span>Invite to Trip</span></button><div class="h-5 w-px bg-outline-variant/40 hidden sm:block"></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="hidden lg:flex flex-col text-right"><span class="font-label-md text-label-md text-on-surface leading-tight">Captain Marcus</span><span class="font-label-sm text-label-sm text-primary font-medium">Expedition Lead</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/20" src="https://lh3.googleusercontent.com/aida/AEtjO1W1OxvGTEGRFaQjp2bIxTSmKpgllYMINoXrtN0TMpsExUAOUPYtEo8_iujL46urBEeGz9UguHur0K2IxB7CbSa9tcBDP7UCCQ-LkJyRkkAf1UA1O2dXerSdUbRD3rBFlXCqquyTXcOXoz2-Due0OBOz6XCjntBDlArhYODMtnuce2O_bAQZgQnNQsja4wQc_vj_TBA_Wfgjolf17Vntu5AEO5_tm_MC5gsCJVxehvZ-vl6CnR25JsSvSQ"/></div></div></div></header><main class="w-full pt-16 bg-background min-h-screen"><div class="flex flex-col w-full">
+<div class="w-full px-gutter md:px-gutter-lg max-w-[1440px] mx-auto py-space-md space-y-space-lg">
+<!-- Top Breadcrumb & Status Ribbon -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm pb-space-xs">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-mono-data text-mono-data">
+<span class="flex items-center gap-1.5 px-2 py-0.5 rounded bg-primary/10 text-primary font-semibold text-label-sm">
+<span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
+          TELEMETRY LIVE
+        </span>
+<span>/</span>
+<span>SECTOR: SIERRA CASCADE PASS</span>
+<span>/</span>
+<span class="text-on-surface font-semibold">DAY 03 OF 05</span>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-2 text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary text-[18px]">cloud</span>
+<span>19°C Dry Asphalt • Wind 8kt WNW</span>
+</div>
+<div class="h-4 w-px bg-outline-variant/50 hidden md:block"></div>
+<span class="font-mono-data text-mono-data text-label-sm px-2 py-1 rounded bg-surface-container text-on-surface-variant">Sync: 14s ago</span>
+</div>
+</div>
+<!-- Section 1: Trip Command Header & Captain Invite Bento -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+<!-- Main Trip Details Card -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -right-16 -top-16 w-56 h-56 bg-primary-fixed/30 rounded-full blur-3xl pointer-events-none"></div>
+<div>
+<div class="flex items-center gap-space-sm mb-space-xs">
+<span class="px-2.5 py-1 rounded-full bg-surface-container font-mono-data text-label-sm text-on-surface-variant uppercase tracking-wider">PCT Expedition Run</span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container/20 text-on-secondary-container font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">local_fire_department</span> High Sierra Traverse
+            </span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface font-bold tracking-tight mt-space-xs">
+            Pacific Crest Ridge Ride
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-space-xs">
+            640 km • 8 Riders in Convoy • Day 3 of 5 • Current Base: Mammoth Lakes, CA
+          </p>
+</div>
+<!-- Metric Badges Row -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm mt-space-lg pt-space-md bg-surface-container-low rounded-lg p-space-md">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Route Target</span>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">640 km</span>
+<span class="font-mono-data text-label-sm text-primary flex items-center gap-0.5">384 km done</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Convoy Formation</span>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">8 Bikes</span>
+<span class="font-mono-data text-label-sm text-primary flex items-center gap-0.5">0 Deficits</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Lead Pace</span>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">62 km/h</span>
+<span class="font-mono-data text-label-sm text-on-surface-variant">Rolling avg</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase">Next Muster</span>
+<span class="font-headline-md text-headline-md font-bold text-secondary">Tioga Pass</span>
+<span class="font-mono-data text-label-sm text-on-surface-variant">in 14.2 km</span>
+</div>
+</div>
+</div>
+<!-- Captain Invite Dispatch Card -->
+<div class="lg:col-span-5 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between relative">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center text-on-primary-container shadow-xs">
+<span class="material-symbols-outlined text-[22px]">link</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-surface leading-snug">Rider Convoy Access</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono-data">Token expires in 48h</span>
+</div>
+</div>
+<button class="p-2 rounded-lg hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" id="regenBtn" title="Regenerate Passphrase">
+<span class="material-symbols-outlined text-[18px]">cached</span>
+</button>
+</div>
+<div class="mt-space-md space-y-space-sm">
+<label class="font-label-sm text-label-sm text-on-surface-variant block">Encrypted Invite Link</label>
+<div class="flex items-center gap-space-xs bg-surface-container-low p-1.5 rounded-lg">
+<input class="bg-transparent font-mono-data text-mono-data text-on-surface px-space-sm w-full outline-none font-medium selection:bg-primary-fixed" id="inviteUrl" readonly="" value="wayfarer.app/join/pcr-ride-9042"/>
+<button class="px-space-md py-1.5 rounded bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md flex items-center gap-1 transition-all active:scale-95 shadow-xs whitespace-nowrap" id="copyInviteBtn" onclick="copyTripLink()">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span id="copyBtnText">Copy</span>
+</button>
+<button class="p-1.5 rounded bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors" id="qrModalBtn" onclick="toggleQrModal(true)" title="Display QR Code">
+<span class="material-symbols-outlined text-[18px]">qr_code_2</span>
+</button>
+</div>
+</div>
+<!-- Gate Mode & Live Riders List -->
+<div class="mt-space-md pt-space-sm flex items-center justify-between border-t border-outline-variant/30">
+<div class="flex items-center gap-space-xs">
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" id="approvalToggle" onchange="toggleGateMode(this)" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-container peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-on-surface after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</label>
+<span class="font-label-sm text-label-sm text-on-surface font-medium" id="gateLabel">Captain Approval Req.</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex -space-x-2 overflow-hidden">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold text-label-sm shadow-xs">M</div>
+<div class="w-7 h-7 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-bold text-label-sm shadow-xs">E</div>
+<div class="w-7 h-7 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold text-label-sm shadow-xs">D</div>
+<div class="w-7 h-7 rounded-full bg-inverse-surface text-inverse-on-surface flex items-center justify-center font-bold text-label-sm shadow-xs">+5</div>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold">+4 today</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 2: Real-time Live Convoy Viewport (Google Maps Canvas & HUD) -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-md relative overflow-hidden">
+<!-- Header Bar inside Map Viewport -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm mb-space-sm px-space-xs">
+<div class="flex items-center gap-space-sm">
+<div class="w-3 h-3 rounded-full bg-primary animate-pulse"></div>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">Live Convoy Telemetry View</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-mono-data text-label-sm text-on-surface-variant">SR-120 West Corridor</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center gap-2 px-3 py-1 bg-surface-container-low rounded-lg">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm font-semibold text-on-surface">Convoy: Cohesive (2.1 km Span)</span>
+</div>
+<button class="px-space-md py-1.5 rounded bg-error-container hover:bg-error text-error hover:text-on-error font-label-md text-label-md font-semibold flex items-center gap-1.5 transition-colors shadow-xs active:scale-95" onclick="pingCaptainBeacon()">
+<span class="material-symbols-outlined text-[16px]">e911_emergency</span>
+<span>SOS Beacon</span>
+</button>
+</div>
+</div>
+<!-- Main GIS Container -->
+<div class="relative w-full h-[520px] rounded-lg overflow-hidden bg-surface-container-high shadow-inner">
+<!-- Interactive Map Visual Canvas with styled layers -->
+<div class="w-full h-full bg-cover bg-center relative select-none" data-location="Tioga Pass, Yosemite National Park, California" style="">
+<!-- Ambient SVG Map Overlay: Elevation contours, Route Line & Waypoints -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient id="routeGradient" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#006948" stop-opacity="0.9"></stop>
+<stop offset="65%" stop-color="#00855d" stop-opacity="0.9"></stop>
+<stop offset="100%" stop-color="#fea619" stop-opacity="0.9"></stop>
+</lineargradient>
+<filter height="140%" id="glow" width="140%" x="-20%" y="-20%">
+<fegaussianblur result="glow" stddeviation="3"></fegaussianblur>
+<fecomposite in="SourceGraphic" in2="glow" operator="over"></fecomposite>
+</filter>
+</defs>
+<!-- Topography contours (aesthetic lines) -->
+<path d="M -50 200 C 150 160 300 240 500 180 S 750 220 1100 150 S 1400 200 1600 170" fill="none" opacity="0.4" stroke="#bccac0" stroke-dasharray="4 4" stroke-width="1.2"></path>
+<path d="M -50 280 C 180 230 350 310 580 260 S 820 290 1150 240 S 1380 280 1600 260" fill="none" opacity="0.3" stroke="#bccac0" stroke-dasharray="4 4" stroke-width="1.2"></path>
+<!-- Primary Highway Vector Path -->
+<path class="text-surface-container-lowest" d="M 80 410 C 220 370, 310 320, 480 290 S 760 210, 940 160 S 1180 130, 1380 90" fill="none" id="expeditionRoute" opacity="0.75" stroke="currentColor" stroke-linecap="round" stroke-width="8"></path>
+<path d="M 80 410 C 220 370, 310 320, 480 290 S 760 210, 940 160 S 1180 130, 1380 90" fill="none" filter="url(#glow)" stroke="url(#routeGradient)" stroke-linecap="round" stroke-width="4"></path>
+</svg>
+<!-- Interactive Rider Pin 1: Marcus (Lead) -->
+<div class="absolute top-[148px] left-[920px] transform -translate-x-1/2 -translate-y-1/2 cursor-pointer group" onclick="focusRider('Marcus')">
+<div class="relative flex items-center justify-center">
+<div class="w-10 h-10 rounded-full bg-primary/20 animate-ping absolute"></div>
+<div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-lg font-bold text-label-md border-2 border-white transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-[18px]">navigation</span>
+</div>
+</div>
+<!-- Pin Card Callout -->
+<div class="absolute left-1/2 -translate-x-1/2 bottom-full mb-2 hidden group-hover:flex flex-col bg-surface-container-lowest p-2 rounded-lg shadow-xl whitespace-nowrap z-30 pointer-events-none">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-headline-sm text-label-md font-bold text-on-surface">Marcus Vance (Lead)</span>
+</div>
+<div class="flex items-center gap-2 font-mono-data text-label-sm text-on-surface-variant mt-0.5">
+<span>64 km/h</span>
+<span>•</span>
+<span>BMW R1250GS</span>
+<span>•</span>
+<span class="text-primary font-bold">Point</span>
+</div>
+</div>
+</div>
+<!-- Interactive Rider Pin 2: Elena (Mid-Pack / Media) -->
+<div class="absolute top-[215px] left-[730px] transform -translate-x-1/2 -translate-y-1/2 cursor-pointer group" onclick="focusRider('Elena')">
+<div class="relative flex items-center justify-center">
+<div class="w-8 h-8 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shadow-md font-bold text-label-sm border-2 border-white transition-transform group-hover:scale-110">
+                E
+              </div>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-full mb-2 hidden group-hover:flex flex-col bg-surface-container-lowest p-2 rounded-lg shadow-xl whitespace-nowrap z-30 pointer-events-none">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="font-headline-sm text-label-md font-bold text-on-surface">Elena Rostova</span>
+</div>
+<div class="flex items-center gap-2 font-mono-data text-label-sm text-on-surface-variant mt-0.5">
+<span>61 km/h</span>
+<span>•</span>
+<span>+0.8 km from Lead</span>
+</div>
+</div>
+</div>
+<!-- Interactive Rider Pin 3: David (Sweeper / Mechanic) -->
+<div class="absolute top-[282px] left-[470px] transform -translate-x-1/2 -translate-y-1/2 cursor-pointer group" onclick="focusRider('David')">
+<div class="relative flex items-center justify-center">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shadow-md font-bold text-label-sm border-2 border-white transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-[16px]">build</span>
+</div>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 bottom-full mb-2 hidden group-hover:flex flex-col bg-surface-container-lowest p-2 rounded-lg shadow-xl whitespace-nowrap z-30 pointer-events-none">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-headline-sm text-label-md font-bold text-on-surface">Dave Miller (Sweeper)</span>
+</div>
+<div class="flex items-center gap-2 font-mono-data text-label-sm text-on-surface-variant mt-0.5">
+<span>58 km/h</span>
+<span>•</span>
+<span>Tail Guard (2.1 km back)</span>
+</div>
+</div>
+</div>
+<!-- Rider Pin 4 & 5 Clusters (Subtle) -->
+<div class="absolute top-[242px] left-[610px] transform -translate-x-1/2 -translate-y-1/2 cursor-pointer">
+<div class="w-7 h-7 rounded-full bg-surface-container-lowest text-on-surface font-bold text-label-sm flex items-center justify-center shadow border border-outline-variant/60">
+              3
+            </div>
+</div>
+<!-- Destination Flag: Tioga Pass Fuel -->
+<div class="absolute top-[85px] left-[1375px] transform -translate-x-1/2 -translate-y-1/2">
+<div class="flex flex-col items-center">
+<div class="px-2 py-0.5 rounded bg-inverse-surface text-inverse-on-surface font-mono-data text-label-sm font-semibold shadow-md whitespace-nowrap mb-1">
+                Tioga Pass Fuel (14.2 km)
+              </div>
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-[16px]">local_gas_station</span>
+</div>
+</div>
+</div>
+<!-- Floating Map HUD Controls (Top Left) -->
+<div class="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur-md rounded-lg p-space-sm shadow-md flex items-center gap-space-sm z-20">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">explore</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-bold">Bearing 284° WNW</span>
+<span class="font-mono-data text-label-sm text-on-surface-variant">Elev: 2,410m MSL</span>
+</div>
+</div>
+<div class="h-6 w-px bg-outline-variant/40"></div>
+<div class="flex items-center gap-1.5">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Live Broadcast</label>
+<input checked="" class="w-4 h-4 accent-primary cursor-pointer" type="checkbox"/>
+</div>
+</div>
+<!-- Floating Elevation Profile Sparkline (Bottom Left) -->
+<div class="absolute bottom-4 left-4 bg-surface-container-lowest/95 backdrop-blur-md rounded-lg p-space-sm shadow-md z-20 hidden md:block max-w-xs w-full">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-on-surface font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary">terrain</span> Sierra Crest Elevation
+              </span>
+<span class="font-mono-data text-label-sm text-on-surface-variant">+640m Climb</span>
+</div>
+<!-- Elevation Graphic -->
+<svg class="w-full h-9" fill="none" viewbox="0 0 200 40" xmlns="http://www.w3.org/2000/svg">
+<path d="M 0 35 Q 30 30, 60 22 T 120 10 T 160 16 T 200 4" fill="none" stroke="#006948" stroke-width="2"></path>
+<path d="M 0 35 Q 30 30, 60 22 T 120 10 T 160 16 T 200 4 L 200 40 L 0 40 Z" fill="#85f8c4" fill-opacity="0.25"></path>
+<circle cx="120" cy="10" fill="#006948" r="3"></circle>
+</svg>
+<div class="flex justify-between text-on-surface-variant font-mono-data text-[10px] mt-0.5">
+<span>Mammoth (2,300m)</span>
+<span>Pass Summit (3,031m)</span>
+</div>
+</div>
+<!-- Floating Map Zoom Pill (Bottom Right) -->
+<div class="absolute bottom-4 right-4 bg-surface-container-lowest/95 backdrop-blur-md rounded-lg shadow-md p-1 flex items-center gap-1 z-20">
+<button class="w-8 h-8 rounded hover:bg-surface-container flex items-center justify-center text-on-surface transition-colors" title="Zoom in">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+<div class="h-4 w-px bg-outline-variant/40"></div>
+<button class="w-8 h-8 rounded hover:bg-surface-container flex items-center justify-center text-on-surface transition-colors" title="Zoom out">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+<div class="h-4 w-px bg-outline-variant/40"></div>
+<button class="w-8 h-8 rounded hover:bg-surface-container flex items-center justify-center text-on-surface transition-colors" title="Center Convoy">
+<span class="material-symbols-outlined text-[18px]">my_location</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Live Convoy Roster Feed Bar -->
+<div class="mt-space-md grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-space-xs font-mono-data text-label-sm">
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-bold text-on-surface">1. Marcus (Lead)</span>
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+</div>
+<span class="text-on-surface-variant text-[11px] mt-1">64 km/h • 0.0 km</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-bold text-on-surface">2. Clara S.</span>
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+</div>
+<span class="text-on-surface-variant text-[11px] mt-1">63 km/h • +0.2 km</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-bold text-on-surface">3. Elena R.</span>
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+</div>
+<span class="text-on-surface-variant text-[11px] mt-1">61 km/h • +0.8 km</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-bold text-on-surface">4. Julian B.</span>
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+</div>
+<span class="text-on-surface-variant text-[11px] mt-1">60 km/h • +1.1 km</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-bold text-on-surface">5. Chloe P.</span>
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+</div>
+<span class="text-on-surface-variant text-[11px] mt-1">59 km/h • +1.4 km</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-bold text-on-surface">6. Tariq A.</span>
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+</div>
+<span class="text-on-surface-variant text-[11px] mt-1">58 km/h • +1.6 km</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-bold text-on-surface">7. Zoe H.</span>
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+</div>
+<span class="text-on-surface-variant text-[11px] mt-1">58 km/h • +1.9 km</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<div class="flex items-center justify-between">
+<span class="font-bold text-on-surface">8. David (Sweep)</span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<span class="text-on-surface-variant text-[11px] mt-1">58 km/h • +2.1 km</span>
+</div>
+</div>
+</div>
+<!-- Section 3 & 4 Grid: Split Ledger & Shared Photo Vault -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+<!-- Split Ledger Panel (7 Cols) -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<!-- Top Ledger Summary Strip -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-md">
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">payments</span>
+<h3 class="font-headline-md text-headline-md font-bold text-on-surface">Expedition Ledger</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Equalized trip expense splits with auto-settlement</p>
+</div>
+<button class="px-space-md py-2 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md flex items-center gap-1.5 transition-all shadow-xs active:scale-95" onclick="openAddBillModal()">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>Add New Bill</span>
+</button>
+</div>
+<!-- Aggregate Metric Cards -->
+<div class="grid grid-cols-3 gap-space-sm my-space-md">
+<div class="p-space-md rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Total Group Spent</span>
+<span class="font-headline-md text-headline-md font-bold text-on-surface mt-1">$1,842.00</span>
+<span class="font-mono-data text-[11px] text-on-surface-variant">Across 14 receipts</span>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Your Share (1/8)</span>
+<span class="font-headline-md text-headline-md font-bold text-on-surface mt-1">$230.25</span>
+<span class="font-mono-data text-[11px] text-on-surface-variant">Allocated liability</span>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Your Net Position</span>
+<span class="font-headline-md text-headline-md font-bold text-primary mt-1">+$85.50</span>
+<span class="font-mono-data text-[11px] text-primary font-semibold">To receive back</span>
+</div>
+</div>
+<!-- Pending Settlement Recommendation Box -->
+<div class="p-space-md rounded-lg bg-primary-fixed/30 flex items-center justify-between gap-space-sm mb-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-label-sm">D</div>
+<div>
+<span class="font-label-md text-label-md font-semibold text-on-surface block">David Miller owes you $45.00</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">For Day 2 Yosemite Cabins differential</span>
+</div>
+</div>
+<button class="px-space-md py-1.5 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md transition-all shadow-xs active:scale-95" onclick="settleBalance('David', 45.00)">
+              Settle Up
+            </button>
+</div>
+<!-- Ledger Table -->
+<div class="space-y-space-xs" id="ledgerList">
+<!-- Item 1 -->
+<div class="flex items-center justify-between p-space-sm rounded-lg hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-space-md">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">hotel</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Tioga Pass Cabin Lodge</h4>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<span>Paid by Marcus</span>
+<span>•</span>
+<span class="font-mono-data text-label-sm">Split 8 ways</span>
+<span>•</span>
+<span>Yesterday</span>
+</div>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-label-md font-bold text-on-surface font-mono-data">$640.00</span>
+<span class="block font-mono-data text-label-sm text-on-surface-variant">Your part: $80.00</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center justify-between p-space-sm rounded-lg hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-space-md">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">local_gas_station</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Highway Shell Fuel &amp; Snacks</h4>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<span>Paid by Elena</span>
+<span>•</span>
+<span class="font-mono-data text-label-sm">Split 4 riders</span>
+<span>•</span>
+<span>Today 09:30</span>
+</div>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-label-md font-bold text-on-surface font-mono-data">$134.50</span>
+<span class="block font-mono-data text-label-sm text-on-surface-variant">Your part: $33.62</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center justify-between p-space-sm rounded-lg hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-space-md">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">outdoor_grill</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md font-bold text-on-surface">Campground Firewood &amp; Supplies</h4>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<span>Paid by Dave</span>
+<span>•</span>
+<span class="font-mono-data text-label-sm">Split 8 ways</span>
+<span>•</span>
+<span>Day 1</span>
+</div>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline-sm text-label-md font-bold text-on-surface font-mono-data">$48.00</span>
+<span class="block font-mono-data text-label-sm text-on-surface-variant">Your part: $6.00</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-space-md border-t border-outline-variant/30 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>All transactions sync to offline vault</span>
+<button class="text-primary hover:underline font-semibold flex items-center gap-1">
+<span>Export CSV Ledger</span>
+<span class="material-symbols-outlined text-[14px]">download</span>
+</button>
+</div>
+</div>
+<!-- Shared Photo Vault Panel (5 Cols) -->
+<div class="lg:col-span-5 bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-md">
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">photo_library</span>
+<h3 class="font-headline-md text-headline-md font-bold text-on-surface">Shared Photo Vault</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">142 photos uploaded by 6 riders</p>
+</div>
+<span class="px-2.5 py-1 rounded bg-surface-container font-mono-data text-label-sm font-semibold text-on-surface">Day 3 Tagged</span>
+</div>
+<!-- Drag and Drop Upload Box -->
+<div class="cursor-pointer group p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-all flex flex-col items-center justify-center text-center" onclick="document.getElementById('photoInput').click()">
+<input class="hidden" id="photoInput" multiple="" onchange="handleUpload(this)" type="file"/>
+<div class="w-10 h-10 rounded-full bg-surface-container group-hover:bg-primary-container text-on-surface group-hover:text-on-primary-container flex items-center justify-center transition-colors mb-2">
+<span class="material-symbols-outlined text-[20px]">add_a_photo</span>
+</div>
+<span class="font-label-md text-label-md font-bold text-on-surface">Add Trip Photos</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Auto-geotags location to Mammoth Lakes</span>
+</div>
+<!-- Photo Mosaic Grid -->
+<div class="grid grid-cols-2 gap-space-sm mt-space-md">
+<!-- Photo 1 -->
+<div class="group relative rounded-lg overflow-hidden h-36 bg-surface-container shadow-xs">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Expedition motorcycles lined up on the edge of a high-altitude Pacific mountain pass, dramatic granite cliffs and pine forests under crisp morning sunlight, documentary outdoor adventure photography in lush emerald and cool slate tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLYVlOKFqOZ3X8Anch52yfazB9jPMHcGFg4Tq6kTwZl-2w7tor7zn3L7N7W4MVDKkWJk1guf20LJbVUdbE1sl0jqr3m-MoT948Y_bmeY9UiHs4aTbJdGf_xTnzXWksBD6izcTQf5kkY9RiJO4qDbDh4JzGACAcA4mYrVdjLkgpbxQi0qtBc43YthQHYzaTmEZIekNGgwrxdZAWmp5N1RV1dp8FgvnPRrA8ary8YK2spkYa7zi1PgI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-90 p-2.5 flex flex-col justify-end text-white">
+<span class="font-label-sm text-label-sm font-bold leading-tight">Elena R.</span>
+<span class="font-mono-data text-[11px] opacity-80">Tioga Summit • 08:42</span>
+</div>
+</div>
+<!-- Photo 2 -->
+<div class="group relative rounded-lg overflow-hidden h-36 bg-surface-container shadow-xs">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Motorcycle rider with helmet looking over a vast alpine valley with a winding asphalt road cutting through misty coniferous forest, warm amber morning highlights, cinematic expedition atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhBgHQhSTiSqd0nnKCYul9IYCyN6rvvOxvEvrqXbGV8vV5FHmzPh8csq1EjdG6uaJY2ir94yddVBCawrFUI2-5_lXRYOpnltlZTnQPXgM5Z2ffQZOJQ7hZM53N-R_ojOWyZA_N0_lPn2oiw1dr96RvZdenWGG25EA0PJ4NYLXbaTSedyJobUgKpUXrQwKyVVG6x72kOXIpGAqo0tDaD75nJ8BRJ6uFCIt4VkAonySLXJYx3l-4WQE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-90 p-2.5 flex flex-col justify-end text-white">
+<span class="font-label-sm text-label-sm font-bold leading-tight">Marcus V.</span>
+<span class="font-mono-data text-[11px] opacity-80">Donohue Pass • 10:15</span>
+</div>
+</div>
+<!-- Photo 3 -->
+<div class="group relative rounded-lg overflow-hidden h-36 bg-surface-container shadow-xs">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Close up of a motorcycle engine and luggage rack with dusty trail maps and strapped fuel canisters resting at a rustic log cabin, warm tactile expedition gear texture, clean natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1zWR1hduDzi9HN9bL_Sp6kq93tz7CCCni_cr46Sm7kvRkOn5jXr72YoTNXiwXT1HR0NXlDLNEzIQGg1J6frEbOrqwp-c9fNdXaQkVDgXxLp56aymw-lR2hMqV0oVcutzs0H-mXz515m7pMS7Y7m8HTxBAydMuKLZnGmhCYcgO8No5P3p0J08slBST00ko1HAQHQaUwKfhrs5ZrGft3t7f24fBcVu7nkIO_XE0ilvFIcuhXahp-oI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-90 p-2.5 flex flex-col justify-end text-white">
+<span class="font-label-sm text-label-sm font-bold leading-tight">Dave M.</span>
+<span class="font-mono-data text-[11px] opacity-80">Cabin 4 Base • 07:10</span>
+</div>
+</div>
+<!-- Photo 4 (Counter overlay) -->
+<div class="group relative rounded-lg overflow-hidden h-36 bg-surface-container shadow-xs cursor-pointer" onclick="alert('Opening Full Vault Grid...')">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Group of 8 adventure travelers wearing helmets and riding gear gathered around a wooden camp table checking digital maps and drinking coffee, morning mist in the mountain backdrop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1VsF36hPbOG_jOVz8Zs2Zio7m89cmz9ga5AxBb4-x4VfqCL-WLWowYDl88POs6l9yqg-P8Jy_a_mNzYSDkY6yy9JXPAIwA4pVF6P1UvQA0RLX_aaH_fmlghFhzfBuWvQZUgercvcmtSwAnEr5Pd7VAy1ulmnOOVjZ4W4sDF6w8TwAkZF8UBdIByV8Am85GaaIiF_soA0ccoP6DxmCcAbAGuv7snr8uOiAorCWQvHsXmC8OVxWMsA"/>
+<div class="absolute inset-0 bg-inverse-surface/80 backdrop-blur-xs flex flex-col items-center justify-center text-inverse-on-surface">
+<span class="font-headline-md text-headline-md font-bold">+138</span>
+<span class="font-label-sm text-label-sm opacity-90">View All Gallery</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-space-md border-t border-outline-variant/30 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Synced over Starlink uplink</span>
+<button class="text-primary hover:underline font-semibold flex items-center gap-1">
+<span>Download All ZIP</span>
+<span class="material-symbols-outlined text-[14px]">archive</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Modal: Add Bill Expense Form (Hidden by default) -->
+<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-sm z-50 hidden flex items-center justify-center p-gutter" id="addBillModal">
+<div class="bg-surface-container-lowest rounded-xl max-w-lg w-full p-space-lg shadow-2xl relative">
+<div class="flex items-center justify-between pb-space-md border-b border-outline-variant/30">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+</div>
+<h3 class="font-headline-md text-headline-md font-bold text-on-surface">Record Expedition Expense</h3>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface" onclick="closeAddBillModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<form class="mt-space-md space-y-space-md" id="newBillForm" onsubmit="handleNewBill(event)">
+<div>
+<label class="font-label-sm text-label-sm text-on-surface font-semibold block mb-1">Expense Title / Description</label>
+<input class="w-full px-space-md py-2 rounded-lg bg-surface-container-low border-0 text-on-surface font-body-md outline-none focus:ring-2 focus:ring-primary" id="billTitle" placeholder="e.g. Sierra Summit Diner Lunches" required="" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-space-md">
+<div>
+<label class="font-label-sm text-label-sm text-on-surface font-semibold block mb-1">Total Amount ($ USD)</label>
+<input class="w-full px-space-md py-2 rounded-lg bg-surface-container-low border-0 font-mono-data text-mono-data text-on-surface outline-none focus:ring-2 focus:ring-primary" id="billAmount" placeholder="0.00" required="" step="0.01" type="number"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface font-semibold block mb-1">Paid By</label>
+<select class="w-full px-space-md py-2 rounded-lg bg-surface-container-low border-0 text-on-surface font-body-md outline-none focus:ring-2 focus:ring-primary" id="billPayer">
+<option value="Captain Marcus">Marcus (You)</option>
+<option value="Elena Rostova">Elena Rostova</option>
+<option value="David Miller">David Miller</option>
+<option value="Clara S.">Clara S.</option>
+</select>
+</div>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface font-semibold block mb-2">Split Allocation</label>
+<div class="space-y-2">
+<label class="flex items-center gap-2 cursor-pointer">
+<input checked="" class="accent-primary" name="splitType" type="radio" value="equal"/>
+<span class="font-body-sm text-body-sm text-on-surface">Split equally among all 8 active riders</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer">
+<input class="accent-primary" name="splitType" type="radio" value="custom"/>
+<span class="font-body-sm text-body-sm text-on-surface">Select custom subset of convoy riders</span>
+</label>
+</div>
+</div>
+<div class="pt-space-md border-t border-outline-variant/30 flex justify-end gap-space-sm">
+<button class="px-space-md py-2 rounded-lg hover:bg-surface-container text-on-surface font-label-md text-label-md transition-colors" onclick="closeAddBillModal()" type="button">
+            Cancel
+          </button>
+<button class="px-space-lg py-2 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md transition-all shadow-xs" type="submit">
+            Save &amp; Split
+          </button>
+</div>
+</form>
+</div>
+</div>
+<!-- Interactive Modal: QR Code Invite Card (Hidden by default) -->
+<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-sm z-50 hidden flex items-center justify-center p-gutter" id="qrModal">
+<div class="bg-surface-container-lowest rounded-xl max-w-sm w-full p-space-lg shadow-2xl relative text-center">
+<div class="flex justify-between items-center mb-space-md">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">Scan to Join Convoy</span>
+<button class="text-on-surface-variant hover:text-on-surface" onclick="toggleQrModal(false)">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Simulated Crisp SVG QR Code -->
+<div class="w-48 h-48 mx-auto bg-white p-3 rounded-xl border border-outline-variant/40 flex items-center justify-center shadow-inner">
+<svg class="w-full h-full text-on-surface" fill="currentColor" viewbox="0 0 100 100">
+<path d="M0 0h30v30H0z m5 5h20v20H5z m5 5h10v10H10z M70 0h30v30H70z m5 5h20v20H75z m5 5h10v10H80z M0 70h30v30H0z m5 5h20v20H5z m5 5h10v10H10z M40 10h10v10H40z M50 20h10v10H50z M40 40h20v10H40z M20 40h10v20H20z M70 40h10v10H70z M80 50h10v20H80z M40 70h10v10H40z M60 70h10v20H60z M40 90h20v10H40z M70 80h20v10H70z"></path>
+</svg>
+</div>
+<p class="font-mono-data text-mono-data text-on-surface-variant mt-space-md">wayfarer.app/join/pcr-ride-9042</p>
+<span class="font-body-sm text-body-sm text-on-surface-variant block mt-1">Instant NFC and Camera tap configured</span>
+<button class="mt-space-lg w-full py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" onclick="toggleQrModal(false)">
+        Done
+      </button>
+</div>
+</div>
+<!-- Inline Client Interaction Script -->
+<script>
+    function copyTripLink() {
+      const input = document.getElementById('inviteUrl');
+      input.select();
+      navigator.clipboard.writeText(input.value).then(() => {
+        const btnText = document.getElementById('copyBtnText');
+        const originalText = btnText.innerText;
+        btnText.innerText = 'Copied!';
+        setTimeout(() => {
+          btnText.innerText = originalText;
+        }, 2200);
+      });
+    }
+
+    function toggleGateMode(checkbox) {
+      const label = document.getElementById('gateLabel');
+      if (checkbox.checked) {
+        label.innerText = 'Captain Approval Req.';
+      } else {
+        label.innerText = 'Instant Join Enabled';
+      }
+    }
+
+    function toggleQrModal(show) {
+      const modal = document.getElementById('qrModal');
+      if (show) {
+        modal.classList.remove('hidden');
+      } else {
+        modal.classList.add('hidden');
+      }
+    }
+
+    function openAddBillModal() {
+      document.getElementById('addBillModal').classList.remove('hidden');
+    }
+
+    function closeAddBillModal() {
+      document.getElementById('addBillModal').classList.add('hidden');
+    }
+
+    function handleNewBill(e) {
+      e.preventDefault();
+      const title = document.getElementById('billTitle').value;
+      const amount = parseFloat(document.getElementById('billAmount').value).toFixed(2);
+      const payer = document.getElementById('billPayer').value;
+
+      const ledger = document.getElementById('ledgerList');
+      const newRow = document.createElement('div');
+      newRow.className = 'flex items-center justify-between p-space-sm rounded-lg hover:bg-surface-container-low transition-colors bg-primary-fixed/10';
+      newRow.innerHTML = `
+        <div class="flex items-center gap-space-md">
+          <div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+            <span class="material-symbols-outlined text-[20px]">receipt</span>
+          </div>
+          <div>
+            <h4 class="font-label-md text-label-md font-bold text-on-surface">${title}</h4>
+            <div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+              <span>Paid by ${payer}</span>
+              <span>•</span>
+              <span class="font-mono-data text-label-sm">Split 8 ways</span>
+              <span>•</span>
+              <span class="text-primary font-semibold">Just added</span>
+            </div>
+          </div>
+        </div>
+        <div class="text-right">
+          <span class="font-headline-sm text-label-md font-bold text-on-surface font-mono-data">$${amount}</span>
+          <span class="block font-mono-data text-label-sm text-on-surface-variant">Your part: $${(amount / 8).toFixed(2)}</span>
+        </div>
+      `;
+      ledger.prepend(newRow);
+      closeAddBillModal();
+      document.getElementById('newBillForm').reset();
+    }
+
+    function settleBalance(rider, amt) {
+      alert(`Settlement request of $${amt.toFixed(2)} with ${rider} marked as complete and balance equalized.`);
+    }
+
+    function pingCaptainBeacon() {
+      alert('High priority emergency beacon broadcast to all 8 rider headsets & Garmin InReach uplinks.');
+    }
+
+    function focusRider(name) {
+      alert(`Focused map tracking on rider: ${name}`);
+    }
+
+    function handleUpload(input) {
+      if (input.files && input.files.length > 0) {
+        alert(`${input.files.length} photo(s) queued for upload and geotagged to Sierra Crest corridor.`);
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low border-t border-outline-variant/20 py-space-lg"><div class="w-full px-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm text-on-surface-variant font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px] text-primary">satellite_alt</span><span class="font-mono-data text-mono-data">GPS Uplink Active • Oregon Cascades Sector</span></div><div class="text-on-surface-variant font-label-sm text-label-sm">© 2025 Wayfarer Expeditions. Continuous Telemetry Synchronized.</div></div></footer></body></html>

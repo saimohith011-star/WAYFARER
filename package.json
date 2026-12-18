@@ -1,0 +1,24 @@
+{
+  "name": "wayfarer-group-travel-coordination-hub",
+  "version": "1.0.0",
+  "description": "Wayfarer Group Travel Coordination Hub — Full-stack React + Node.js + MongoDB + Cloudinary + Razorpay/Stripe platform",
+  "scripts": {
+    "dev:backend": "cd backend && node server.js",
+    "dev:frontend": "cd frontend && npm.cmd run dev",
+    "build:frontend": "cd frontend && npm.cmd run build",
+    "install:all": "cd backend && npm.cmd install && cd ../frontend && npm.cmd install"
+  },
+  "keywords": [
+    "wayfarer",
+    "group-travel",
+    "convoy-coordination",
+    "react",
+    "nodejs",
+    "mongodb",
+    "cloudinary",
+    "razorpay",
+    "stripe"
+  ],
+  "author": "Wayfarer Expeditions",
+  "license": "MIT"
+}
