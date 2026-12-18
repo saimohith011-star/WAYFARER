@@ -5,12 +5,16 @@ const Razorpay = require('razorpay');
 const { Store } = require('../models/store');
 const { protect } = require('../middleware/authMiddleware');
 
-const RAZORPAY_KEY_ID = process.env.RAZORPAY_KEY_ID || 'rzp_test_wayfarer_demo';
-const RAZORPAY_KEY_SECRET = process.env.RAZORPAY_KEY_SECRET || 'rzp_test_secret_demo';
+const isPlaceholder = (val) =>
+  !val || /^your_/i.test(val) || /demo$/i.test(val);
+
+const RAZORPAY_KEY_ID = (process.env.RAZORPAY_KEY_ID || '').trim();
+const RAZORPAY_KEY_SECRET = (process.env.RAZORPAY_KEY_SECRET || '').trim();
+const hasLiveRazorpayConfig = !isPlaceholder(RAZORPAY_KEY_ID) && !isPlaceholder(RAZORPAY_KEY_SECRET);
 
 let razorpayInstance = null;
 try {
-  if (RAZORPAY_KEY_ID && RAZORPAY_KEY_SECRET) {
+  if (hasLiveRazorpayConfig) {
     razorpayInstance = new Razorpay({
       key_id: RAZORPAY_KEY_ID,
       key_secret: RAZORPAY_KEY_SECRET,
@@ -70,7 +74,7 @@ router.post('/create-order', protect, async (req, res) => {
 
     const orderReceipt = `rcpt_${Date.now()}_${Math.floor(Math.random() * 1000)}`;
 
-    if (razorpayInstance && !RAZORPAY_KEY_ID.includes('demo')) {
+    if (razorpayInstance && hasLiveRazorpayConfig) {
       try {
         const order = await razorpayInstance.orders.create({
           amount: plan.amountPaise,
@@ -103,7 +107,7 @@ router.post('/create-order', protect, async (req, res) => {
       orderId: mockOrderId,
       amount: plan.amountPaise,
       currency: 'INR',
-      keyId: RAZORPAY_KEY_ID,
+      keyId: hasLiveRazorpayConfig ? RAZORPAY_KEY_ID : 'rzp_test_sandbox',
       plan,
       isTestMode: true,
     });
@@ -127,7 +131,7 @@ router.post('/verify', protect, async (req, res) => {
 
     // In production with live keys, verify HMAC sha256 signature
     let isValid = true;
-    if (razorpay_order_id && razorpay_signature && !RAZORPAY_KEY_SECRET.includes('demo')) {
+    if (razorpay_order_id && razorpay_signature && hasLiveRazorpayConfig) {
       const generated_signature = crypto
         .createHmac('sha256', RAZORPAY_KEY_SECRET)
         .update(razorpay_order_id + '|' + razorpay_payment_id)

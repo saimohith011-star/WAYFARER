@@ -12,7 +12,7 @@ export const Footer = () => {
         <div class="flex items-center gap-space-sm text-on-surface-variant font-label-sm text-label-sm">
           <span class="material-symbols-outlined text-[16px] text-primary">satellite_alt</span>
           <span class="font-mono-data text-mono-data">
-            GPS Uplink Active • Oregon &amp; Sierra Cascades Sector • MongoDB &amp; Cloudinary Live
+            India Sector • Mapbox GL JS &amp; Google Places Active
           </span>
         </div>
 

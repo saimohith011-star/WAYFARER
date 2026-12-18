@@ -26,10 +26,10 @@ const AppContent = () => {
 
   if (loading) {
     return (
-      <div class="min-h-screen flex items-center justify-center bg-background">
-        <div class="flex flex-col items-center gap-3">
-          <div class="w-10 h-10 border-4 border-primary border-t-transparent rounded-full animate-spin"></div>
-          <span class="font-headline-sm text-label-md font-bold text-on-surface">Connecting to Wayfarer...</span>
+      <div className="min-h-screen flex items-center justify-center bg-background">
+        <div className="flex flex-col items-center gap-3">
+          <div className="w-10 h-10 border-4 border-primary border-t-transparent rounded-full animate-spin"></div>
+          <span className="font-headline-sm text-label-md font-bold text-on-surface">Connecting to Wayfarer...</span>
         </div>
       </div>
     );
@@ -38,9 +38,9 @@ const AppContent = () => {
   // 1. Not logged in -> Show Login or Register Page directly!
   if (!user) {
     return (
-      <div class="min-h-screen flex flex-col bg-background font-body-md text-on-surface antialiased">
+      <div className="min-h-screen flex flex-col bg-background font-body-md text-on-surface antialiased">
         <Navbar />
-        <main class="flex-1 w-full pt-16 bg-background flex items-center justify-center">
+        <main className="flex-1 w-full pt-16 bg-background flex items-center justify-center">
           {authView === 'login' ? (
             <LoginPage onSwitchToRegister={() => setAuthView('register')} />
           ) : (
@@ -55,9 +55,9 @@ const AppContent = () => {
   // 2. Logged in, but hasn't selected or created a group -> Ask to Create or Join a Group!
   if (!activeGroup) {
     return (
-      <div class="min-h-screen flex flex-col bg-background font-body-md text-on-surface antialiased">
+      <div className="min-h-screen flex flex-col bg-background font-body-md text-on-surface antialiased">
         <Navbar />
-        <main class="flex-1 w-full pt-16 bg-background">
+        <main className="flex-1 w-full pt-16 bg-background">
           <GroupSelectPage />
         </main>
         <PaymentModal />
@@ -68,10 +68,10 @@ const AppContent = () => {
 
   // 3. Logged in with an active group -> Show Group Dashboard with real dynamic data!
   return (
-    <div class="min-h-screen flex flex-col bg-background font-body-md text-on-surface antialiased">
+    <div className="min-h-screen flex flex-col bg-background font-body-md text-on-surface antialiased">
       <Navbar />
 
-      <main class="flex-1 w-full pt-16 bg-background">
+      <main className="flex-1 w-full pt-16 bg-background">
         <GroupDashboardPage />
       </main>
 

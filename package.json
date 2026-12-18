@@ -1,23 +1,25 @@
 {
   "name": "wayfarer-group-travel-coordination-hub",
   "version": "1.0.0",
-  "description": "Wayfarer Group Travel Coordination Hub — Full-stack React + Node.js + MongoDB + Cloudinary + Razorpay/Stripe platform",
+  "description": "Wayfarer Group Travel Coordination Hub — Full-stack React, Vite, Mapbox GL JS, Google Places, Node.js, MongoDB, Cloudinary & Razorpay/Stripe platform",
   "scripts": {
     "dev:backend": "cd backend && node server.js",
-    "dev:frontend": "cd frontend && npm.cmd run dev",
-    "build:frontend": "cd frontend && npm.cmd run build",
-    "install:all": "cd backend && npm.cmd install && cd ../frontend && npm.cmd install"
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "test:backend": "cd backend && node test_mapbox_journeys.js",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install"
   },
   "keywords": [
     "wayfarer",
     "group-travel",
     "convoy-coordination",
+    "mapbox",
+    "google-places",
     "react",
     "nodejs",
     "mongodb",
     "cloudinary",
-    "razorpay",
-    "stripe"
+    "razorpay"
   ],
   "author": "Wayfarer Expeditions",
   "license": "MIT"
