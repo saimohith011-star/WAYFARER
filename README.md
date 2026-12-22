@@ -231,10 +231,6 @@ Configure the frontend Mapbox token:
 VITE_MAPBOX_ACCESS_TOKEN=your_mapbox_public_access_token
 ```
 
-Use your own credentials and keep secret keys out of source control. Do not commit `.env` files or expose private API credentials in screenshots or public documentation.
-
-Some integrations may be unavailable until their provider credentials, API permissions, billing settings, and restrictions are configured correctly.
-
 ## 7. Running the Application
 
 Start the backend from the backend directory:
@@ -377,8 +373,6 @@ docs/screenshots/
 ```
 
 Recommended screenshots include the login page, registration page, dashboard, map interface, rider journey, expense ledger, and photo gallery.
-
-Add the actual screenshot files using these names, or update the Markdown paths to match the filenames you upload.
 
 ### Login Page
 
