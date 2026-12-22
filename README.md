@@ -376,39 +376,31 @@ Recommended screenshots include the login page, registration page, dashboard, ma
 
 ### Login Page
 
-![Wayfarer Login Page](<img width="1232" height="791" alt="image" src="https://github.com/user-attachments/assets/62f502fe-f9ee-4920-acf9-68269772351a" />
-)
+![Wayfarer Login Page](https://github.com/user-attachments/assets/62f502fe-f9ee-4920-acf9-68269772351a)
 
 ### Registration Page
 
-![Wayfarer Registration Page](<img width="1260" height="867" alt="image" src="https://github.com/user-attachments/assets/3504802b-defe-416d-b66d-abed889513f4" />
-)
+![Wayfarer Registration Page](https://github.com/user-attachments/assets/3504802b-defe-416d-b66d-abed889513f4)
 
 ### Dashboard
 
-![Wayfarer Dashboard](<img width="595" height="783" alt="image" src="https://github.com/user-attachments/assets/e811611e-3021-41ec-9172-5e8c02676532" />
-)
+![Wayfarer Dashboard](https://github.com/user-attachments/assets/e811611e-3021-41ec-9172-5e8c02676532)
 
 ### Map and Route Planning
 
-![Wayfarer Map and Route Planning](<img width="1148" height="503" alt="image" src="https://github.com/user-attachments/assets/a4c42ce8-ec8a-44da-92ce-992401ec1ece" />
-)
+![Wayfarer Map and Route Planning](https://github.com/user-attachments/assets/a4c42ce8-ec8a-44da-92ce-992401ec1ece)
 
 ### Rider Journey
 
-![Wayfarer Rider Journey](<img width="1148" height="503" alt="image" src="https://github.com/user-attachments/assets/7d62bd11-6555-4f3f-a0a7-b20a38e3776c" />
-)
+![Wayfarer Rider Journey](https://github.com/user-attachments/assets/7d62bd11-6555-4f3f-a0a7-b20a38e3776c)
 
 ### Expense Ledger
 
-![Wayfarer Expense Ledger](<img width="1231" height="486" alt="image" src="https://github.com/user-attachments/assets/110cdf21-a413-4502-a45e-29657777b146" />
-)
+![Wayfarer Expense Ledger](https://github.com/user-attachments/assets/110cdf21-a413-4502-a45e-29657777b146)
 
 ### Shared Photo Gallery
 
-![Wayfarer Photo Gallery](<img width="1292" height="546" alt="image" src="https://github.com/user-attachments/assets/9b8c8a96-34aa-4bbd-81a8-20830a5f4653" />
-)
-
+![Wayfarer Photo Gallery](https://github.com/user-attachments/assets/9b8c8a96-34aa-4bbd-81a8-20830a5f4653)
 ## 12. Code0-Assisted Development Activities
 
 Code0 was used as an AI development assistant during project analysis and improvement planning. Its role was to help inspect the existing codebase, understand implementation structure, identify potential problems, and evaluate areas requiring further validation.
